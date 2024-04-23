@@ -4,7 +4,7 @@
 
 ここでは、公立はこだて未来大学で Desktop Linux ユーザとして生活していくうえで知っておくと便利な事柄について紹介します。
 
-## Network-Manager での fun-wifi 接続
+## NetworkManager での fun-wifi 接続
 認証をトンネル化TLS（デフォルト）から保護付きEAP(PEAP)にしてCA証明書は必要ありませんにチェック入れる、あとはいつものIDとパスワードでつながる感じです
 
 - NetworkManager使ってない人はわかりません、あしからず 
