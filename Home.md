@@ -1,4 +1,5 @@
 Welcome to the FUN-Desktop-Linux-Wiki wiki!
+![logo](./logo.png)
 
 ![](./welcome.gif)
 
