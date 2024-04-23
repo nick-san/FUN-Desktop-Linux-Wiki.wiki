@@ -1,5 +1,7 @@
 Welcome to the FUN-Desktop-Linux-Wiki wiki!
 
+![](./welcome.gif)
+
 # ここはなに
 
 FUN Desktop Linux ユーザ会 での情報の積みあげや、おもしろ情報をアーカイブするためのWikiです。
